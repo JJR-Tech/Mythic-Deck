@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade - Mythic Analyzer</title>
+  <style>
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #334155;
+      --text-muted: #64748b;
+      --border-color: #e2e8f0;
+      --accent-color: #6d28d9;
+      --accent-hover: #5b21b6;
+      --subcard-bg: #f1f5f9;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg-color: #0b0f19;
+        --card-bg: #111827;
+        --text-primary: #f8fafc;
+        --text-secondary: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border-color: #1e293b;
+        --accent-color: #a78bfa;
+        --accent-hover: #c4b5fd;
+        --subcard-bg: #1e293b;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-secondary);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+
+    header {
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    h1 {
+      color: var(--text-primary);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 0.4rem;
+    }
+
+    .last-updated {
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    section {
+      margin-bottom: 2rem;
+    }
+
+    h2 {
+      color: var(--text-primary);
+      font-size: 1.35rem;
+      font-weight: 600;
+      margin-bottom: 0.75rem;
+      padding-bottom: 0.35rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    h3 {
+      color: var(--text-primary);
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-top: 1.25rem;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+    }
+
+    ul {
+      margin: 0.5rem 0 1rem 1.5rem;
+    }
+
+    li {
+      margin-bottom: 0.5rem;
+    }
+
+    strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--accent-color);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background-color: var(--subcard-bg);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding-top: 1.5rem;
+      margin-top: 2.5rem;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 1.5rem 1.25rem;
+      }
+
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Política de Privacidade</h1>
+      <p class="last-updated">Última atualização: 30 de novembro de 2026</p>
+    </header>
+
+    <main>
+      <section>
+        <p>
+          O aplicativo <strong>Mythic Analyzer</strong> (também identificado como <strong>MGTLifeCounter</strong>), desenvolvido por <strong>JhonnyJRamos</strong>, respeita a sua privacidade. Este aplicativo é uma ferramenta independente de apoio para jogadores de <em>Magic: The Gathering</em>, oferecendo recursos de construção e análise de decks, contador de vida, leitura de cartas e assistente estratégico baseado em inteligência artificial.
+        </p>
+      </section>
+
+      <section>
+        <h2>Coleta e Uso de Dados</h2>
+        <p>
+          O aplicativo foi projetado para priorizar o armazenamento local no dispositivo e <strong>não exige criação de conta</strong> nem coleta dados de identificação pessoal diretamente pelo desenvolvedor (como nome, endereço, telefone ou lista de contatos).
+        </p>
+        <p>As informações tratadas pelo aplicativo restringem-se às seguintes funcionalidades:</p>
+
+        <h3>1. Dados Armazenados Localmente no Dispositivo</h3>
+        <p>
+          Decks criados ou importados, listas de cartas, métricas de análise (curva de mana, categorias e classificação de <em>Bracket</em>), histórico de conversas do chat e preferências de uso ficam armazenados <strong>exclusivamente no armazenamento local</strong> do seu aparelho. O desenvolvedor não possui acesso remoto aos seus decks salvos.
+        </p>
+
+        <h3>2. Análise de Deck com Inteligência Artificial (Firebase AI Logic)</h3>
+        <p>
+          Quando você utiliza voluntariamente o <strong>Chat Analista de Deck com IA</strong>, o aplicativo transmite apenas os dados técnicos necessários para gerar a resposta solicitada:
+        </p>
+        <ul>
+          <li>A lista de cartas do deck ativo (nomes, quantidades e textos de regras);</li>
+          <li>Métricas estruturais da lista (formato, comandante, identidade de cor e classificação de <em>Bracket</em>);</li>
+          <li>A pergunta ou instrução digitada por você no campo de mensagens.</li>
+        </ul>
+        <p>
+          Esses dados são processados por meio do <strong>Firebase AI Logic</strong> (utilizando modelos <strong>Google Gemini</strong>) exclusivamente para fornecer sugestões estratégicas sobre o seu deck. Nenhuma informação pessoal identificável é enviada junto às requisições.
+        </p>
+
+        <h3>3. Segurança e Integridade (Firebase App Check)</h3>
+        <p>
+          Para proteger os serviços de inteligência artificial contra abusos, automação maliciosa e acessos não autorizados, o aplicativo utiliza o <strong>Firebase App Check</strong> integrado à API <strong>Google Play Integrity</strong>. Esse mecanismo realiza verificações técnicas da autenticidade do aplicativo e do dispositivo junto aos servidores do Google.
+        </p>
+
+        <h3>4. Assinaturas e Compras no Aplicativo (Google Play Billing)</h3>
+        <p>
+          O aplicativo oferece plano de assinatura mensal para ampliar a cota de interações com o assistente de IA. Todo o processamento de pagamentos, dados de cartão de crédito, faturamento, renovação e cancelamento é gerenciado exclusivamente pela <strong>Google Play Store</strong>. O desenvolvedor não coleta nem armazena informações financeiras, recebendo apenas o identificador técnico do status da assinatura para liberar os recursos contratados.
+        </p>
+      </section>
+
+      <section>
+        <h2>Permissões do Dispositivo</h2>
+        <p>O aplicativo pode solicitar acesso aos seguintes recursos locais, mediante sua autorização:</p>
+        <ul>
+          <li>
+            <strong>Câmera (Opcional):</strong> Utilizada exclusivamente para leitura e reconhecimento óptico de cartas físicas de <em>Magic: The Gathering</em> em tempo real no dispositivo. Nenhuma foto ou vídeo é gravado, enviado a servidores externos ou compartilhado com terceiros.
+          </li>
+          <li>
+            <strong>Acesso à Internet:</strong> Necessário para consultas ao assistente de IA, validação de assinaturas na Google Play, verificação de integridade do app e sincronização de dados públicos de cartas.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Serviços de Terceiros</h2>
+        <p>
+          O aplicativo utiliza serviços oficiais da plataforma Google/Firebase que podem coletar identificadores técnicos e dados de diagnóstico conforme suas próprias políticas de privacidade:
+        </p>
+        <ul>
+          <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
+          <li><a href="https://payments.google.com/payments/apis-secure/get_legal_document?ldo=0&ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Play Billing</a></li>
+          <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase AI Logic &amp; Google Privacy Policy</a></li>
+          <li><a href="https://developer.android.com/google/play/integrity/overview" target="_blank" rel="noopener noreferrer">Google Play Integrity API</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Anúncios e Rastreamento</h2>
+        <p>
+          Este aplicativo <strong>não exibe anúncios de terceiros</strong> e <strong>não vende ou compartilha dados de usuários</strong> para fins publicitários ou de marketing.
+        </p>
+      </section>
+
+      <section>
+        <h2>Retenção, Exclusão de Dados e Backup</h2>
+        <ul>
+          <li>
+            <strong>Controle e Exclusão:</strong> Você pode apagar seus decks, limpar o histórico de conversas com a IA ou limpar os dados do aplicativo a qualquer momento diretamente nas configurações do app ou do sistema Android, bem como desinstalar o aplicativo para remover todos os registros locais.
+          </li>
+          <li>
+            <strong>Backup na Conta Google:</strong> Caso o recurso de backup automático do Android esteja ativado no seu dispositivo, o sistema operacional poderá salvar uma cópia criptografada das configurações e bancos locais na sua conta Google pessoal para restauração em caso de troca de aparelho. O desenvolvedor não tem acesso a esses backups. Mais informações na <a href="https://support.google.com/android/answer/2819582" target="_blank" rel="noopener noreferrer">documentação de backup do Android</a>.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Privacidade de Crianças</h2>
+        <p>
+          Este aplicativo não é direcionado a menores de 13 anos e não coleta intencionalmente informações pessoais de crianças.
+        </p>
+      </section>
+
+      <section>
+        <h2>Propriedade Intelectual</h2>
+        <p>
+          <em>Magic: The Gathering</em> e seus respectivos símbolos, nomes de cartas e ilustrações são marcas registradas da <strong>Wizards of the Coast LLC</strong>. Este aplicativo é uma ferramenta independente desenvolvida por fãs e não é afiliado, endossado ou patrocinado pela Wizards of the Coast.
+        </p>
+      </section>
+
+      <section>
+        <h2>Alterações nesta Política</h2>
+        <p>
+          Esta Política de Privacidade poderá ser atualizada periodicamente para refletir melhorias no aplicativo ou adequações legais. A data da última revisão estará sempre indicada no topo desta página.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contato</h2>
+        <p>Em caso de dúvidas, solicitações ou preocupações relacionadas à privacidade, entre em contato:</p>
+        <div class="contact-box">
+          <strong>Email:</strong> <a href="mailto:jhonnycpp+mythicanalyzer@gmail.com">jhonnycpp+mythicanalyzer@gmail.com</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 JhonnyJRamos / Mythic Analyzer. Todos os direitos reservados.</p>
+    </footer>
+  </div>
+</body>
+</html>
